@@ -1,0 +1,155 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.ludo {
+    height: 560px;
+    width: 100px;
+    background-color: #00adef;
+    writing-mode: vertical-lr;
+    transform: rotate(180deg);
+    text-transform: capitalize;
+    font-size: 30px;
+    letter-spacing: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.board {
+    height: 560px;
+    width: 560px;
+    background-color: white;
+    margin: 0px 100px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.same {
+    width: 220px;
+    height: 220px;
+    box-sizing: border-box;
+    border: 30px solid;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.diff {
+    width: 120px;
+    height: 220px;
+}
+
+.diff2 {
+    width: 220px;
+    height: 120px;
+}
+
+.diff3 {
+    width: 120px;
+    height: 120px;
+    position: relative;
+}
+
+#red {
+    border-color: #ed1b24;
+}
+
+#gr {
+    border-color: #45ab50;
+}
+
+#blu {
+    border-color: #00adef;
+}
+
+#yl {
+    border-color: #fef200;
+}
+
+.same>div {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+.re {
+    background-color: #ed1b24;
+}
+
+.gre {
+    background-color: #45ab50;
+}
+
+.blue {
+    background-color: #00adef;
+}
+
+.yle {
+    background-color: #fef200;
+}
+
+.diff>div {
+    width: 40px;
+    height: 36.6px;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+
+.rap {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.diff2>div {
+    width: 36.6px;
+    height: 40px;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+.diff3 > div {
+   height: 60px;
+   width: 60px;
+} 
+
+#arro1 { 
+    position: relative;
+    left: 10px;
+    top: 10px;
+    color: #45ab50;
+}
+#arro2 {
+    position: relative;
+    left: 10px;
+    top: 10px;
+    transform: rotate(270deg);
+    color: #ed1b24;
+}
+#arro3 {
+    position: relative;
+    top: 10px; left: 10px;
+    transform: rotate(90deg);
+    color: #fef200;
+}
+#arro4 {
+    position: relative;
+    top: 10px; left: 10px;
+    color: #00adef;
+    transform: rotate(180deg);
+}
+.star {
+    font-size: 30px;
+    padding-top: 5px;
+}
+
+#king {
+    height: 100px;
+    width: 120px;
+    position: absolute;
+}
